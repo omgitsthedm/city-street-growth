@@ -45,7 +45,7 @@ Static HTML/CSS/JS. Single `index.html` + `app.js` + `styles.css`. No framework,
 - Dev / preview: serve the folder statically (e.g. `npx serve .` or Netlify dev); no build needed.
 - Build: none (`publish = "."`, static).
 - Lint/format: none defined.
-- Deploy: `git push origin master` → Netlify auto-publishes IF git-linked (a `.netlify/` state dir is present, suggesting CLI/linked use; verify). **push/deploy = production deploy → gated by `APPROVE LIVE CHANGE`**.
+- Deploy: `git push origin master` → Netlify auto-publishes IF git-linked (a `.netlify/` state dir is present, suggesting CLI/linked use; verify). **push/deploy = production deploy → gated by clear, scoped confirmation from David**.
 
 ## Locked Rules
 

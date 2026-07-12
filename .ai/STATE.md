@@ -49,7 +49,7 @@
 
 - `.env`/secrets.
 - The appended `netlify.toml` force-404 redirect block.
-- `git push` to `master` / Netlify deploy without `APPROVE LIVE CHANGE`.
+- `git push` to `master` / Netlify deploy without clear, scoped confirmation from David.
 
 ## Proposed Changes / Inbox
 

@@ -5,7 +5,7 @@ Generated date/time: 2026-06-28T02:29:02-0700
 Source Base: /Users/davidmarsh/AI-OPS/TEMPLATES/RULES_BASE.md
 Source Header: /Users/davidmarsh/Desktop/LiFi NYC/Clients/City Growth Concept/city-street-growth/.ai/RULES_HEADER.md
 <!-- AI-OPS-GENERATED: edit RULES_HEADER.md or RULES_BASE.md, then rerun generate-rules. -->
-<!-- AI-OPS-CONTENT-CHECKSUM: 1144045155:8784 -->
+<!-- AI-OPS-CONTENT-CHECKSUM: 2899890871:8801 -->
 
 <!-- AI-OPS-CONTENT-BEGIN -->
 ## Project Rules Header
@@ -57,7 +57,7 @@ Static HTML/CSS/JS. Single `index.html` + `app.js` + `styles.css`. No framework,
 - Dev / preview: serve the folder statically (e.g. `npx serve .` or Netlify dev); no build needed.
 - Build: none (`publish = "."`, static).
 - Lint/format: none defined.
-- Deploy: `git push origin master` → Netlify auto-publishes IF git-linked (a `.netlify/` state dir is present, suggesting CLI/linked use; verify). **push/deploy = production deploy → gated by `APPROVE LIVE CHANGE`**.
+- Deploy: `git push origin master` → Netlify auto-publishes IF git-linked (a `.netlify/` state dir is present, suggesting CLI/linked use; verify). **push/deploy = production deploy → gated by clear, scoped confirmation from David**.
 
 ## Locked Rules
 
@@ -88,7 +88,6 @@ Agents must recognize these exact commands:
 
 - `SESSION START`
 - `SESSION CLOSEOUT`
-- `APPROVE LIVE CHANGE`
 - `STOP`
 - `HALT`
 
@@ -147,9 +146,9 @@ In Emergency Mode:
 
 If a STOP or HALT conflicts with automation, human instruction wins.
 
-## APPROVE LIVE CHANGE Protocol
+## Live Change Confirmation Protocol
 
-`APPROVE LIVE CHANGE` is required before any live transactional action unless the action is sandboxed, staged, explicitly David-run, or already protected by a project-specific approved safe path.
+Clear scoped confirmation is required before any live transactional action unless the action is sandboxed, staged, explicitly David-run, or already protected by a project-specific approved safe path.
 
 Approval must be scoped to a specific action. It does not authorize unrelated live changes.
 
@@ -183,7 +182,7 @@ Documentation, generated rules, and state files still require visibility when th
 
 Observational production QA is allowed when it only reads public or authorized state and does not create, mutate, submit, send, buy, book, upload, export, or persist anything.
 
-Transactional production QA is not allowed unless sandboxed, staged, explicitly David-run, or gated by `APPROVE LIVE CHANGE` plus a safe test path.
+Transactional production QA is not allowed unless sandboxed, staged, explicitly David-run, or gated by clear, scoped confirmation from David plus a safe test path.
 
 If a `qa:prod` harness exists, run it instead of improvising checks.
 
@@ -213,9 +212,9 @@ Dangerous operations include:
 - running live transactional QA
 - changing production infrastructure
 
-The required approval phrase for live danger is `APPROVE LIVE CHANGE`.
+Live danger requires clear confirmation from David that identifies the intended production action and scope.
 
-No standing autonomy, Emergency Mode, or "do it all / don't ask" instruction elevates past this gate. Transactional production actions always require `APPROVE LIVE CHANGE`, scoped to the single action.
+Broad standing autonomy does not cover ambiguous or destructive production changes. Confirm the intended live action and scope in plain language before proceeding.
 
 ## Stale State Protocol
 

@@ -6,7 +6,7 @@
 - Dev/preview: `npx serve .` (or Netlify dev) — static site, no build
 - Build: none (`publish = "."`)
 - Lint/format: none defined
-- Deploy: `git push origin master` → Netlify (verify git link; `.netlify/` state dir present). **push/deploy = production deploy** → needs `APPROVE LIVE CHANGE`
+- Deploy: `git push origin master` → Netlify (verify git link; `.netlify/` state dir present). **push/deploy = production deploy** → needs clear, scoped confirmation from David
 
 ## Client Info
 - **Business:** City Street Growth — LittleFightNYC concept / demo microsite
